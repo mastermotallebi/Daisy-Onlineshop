@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="sgBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FAF7FB"/>
+      <stop offset="100%" stop-color="#EEE7F2"/>
+    </radialGradient>
+    <linearGradient id="tortoise" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B3726"/>
+      <stop offset="45%" stop-color="#8D5838"/>
+      <stop offset="100%" stop-color="#3E2317"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4B3E4D" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#8A6E8C" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#sgBg)"/>
+  <ellipse cx="200" cy="274" rx="116" ry="14" fill="#3B2942" fill-opacity="0.1"/>
+  <!-- Left & Right Temples -->
+  <path d="M68 188 L128 158 L134 166 L74 196 Z" fill="#4A2D1F" opacity="0.85"/>
+  <path d="M332 188 L272 158 L266 166 L326 196 Z" fill="#4A2D1F" opacity="0.85"/>
+  <!-- Frame -->
+  <path d="M62 178 C62 162 76 154 108 154 C146 154 166 160 182 174 C192 168 208 168 218 174 C234 160 254 154 292 154 C324 154 338 162 338 178 L334 198 C330 226 306 242 268 242 C234 242 216 226 210 198 C206 186 194 186 190 198 C184 226 166 242 132 242 C94 242 70 226 66 198 Z" fill="url(#tortoise)"/>
+  <!-- Left Lens -->
+  <path d="M78 178 C78 168 90 163 114 163 C144 163 164 170 172 184 C174 212 158 230 130 230 C98 230 80 214 78 178 Z" fill="url(#lensGrad)"/>
+  <!-- Right Lens -->
+  <path d="M322 178 C322 168 310 163 286 163 C256 163 236 170 228 184 C226 212 242 230 270 230 C302 230 320 214 322 178 Z" fill="url(#lensGrad)"/>
+  <!-- Specular highlights & gold hinge pins -->
+  <path d="M90 174 L126 170 L102 214 L88 208 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M242 174 L278 170 L254 214 L240 208 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <circle cx="72" cy="176" r="2.5" fill="#E8C97A"/>
+  <circle cx="328" cy="176" r="2.5" fill="#E8C97A"/>
+</svg>

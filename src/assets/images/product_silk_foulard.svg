@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="scarfBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FAF8FB"/>
+      <stop offset="100%" stop-color="#EFE9F3"/>
+    </radialGradient>
+    <linearGradient id="silkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7BFD9"/>
+      <stop offset="50%" stop-color="#F7F1E5"/>
+      <stop offset="100%" stop-color="#B08EB4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#scarfBg)"/>
+  <ellipse cx="200" cy="312" rx="112" ry="12" fill="#3B2942" fill-opacity="0.09"/>
+  <!-- Draped Silk Foulard -->
+  <path d="M108 106 L278 96 C292 146 296 218 286 292 L114 274 C104 210 102 156 108 106 Z" fill="url(#silkGrad)" stroke="#95719A" stroke-width="2"/>
+  <path d="M126 122 L262 114 C272 156 276 212 268 270 L132 256 C124 202 122 158 126 122 Z" stroke="#D5AF5C" stroke-width="2.5" fill="none"/>
+  <!-- Center Daisy Floral Motif -->
+  <circle cx="200" cy="190" r="32" stroke="#85538E" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="200" cy="190" r="14" fill="#F5CA52"/>
+  <ellipse cx="200" cy="164" rx="6" ry="14" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="216" rx="6" ry="14" fill="#FFFFFF"/>
+  <ellipse cx="174" cy="190" rx="14" ry="6" fill="#FFFFFF"/>
+  <ellipse cx="226" cy="190" rx="14" ry="6" fill="#FFFFFF"/>
+  <circle cx="200" cy="190" r="10" fill="#F5CA52"/>
+</svg>

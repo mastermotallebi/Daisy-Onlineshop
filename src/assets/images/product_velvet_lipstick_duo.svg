@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="lipBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FCF9FA"/>
+      <stop offset="100%" stop-color="#F2E9EF"/>
+    </radialGradient>
+    <linearGradient id="goldTube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A35A"/>
+      <stop offset="50%" stop-color="#F3DD9E"/>
+      <stop offset="100%" stop-color="#B0893D"/>
+    </linearGradient>
+    <linearGradient id="velvetBullet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C85D78"/>
+      <stop offset="100%" stop-color="#8F324C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#lipBg)"/>
+  <ellipse cx="205" cy="308" rx="110" ry="13" fill="#462B3A" fill-opacity="0.1"/>
+  <!-- Blush Compact Case (Left/Back) -->
+  <circle cx="164" cy="236" r="74" fill="#2A202B"/>
+  <circle cx="164" cy="236" r="64" fill="#E8D2DC"/>
+  <circle cx="164" cy="236" r="54" fill="#D5879B"/>
+  <ellipse cx="148" cy="218" rx="18" ry="8" transform="rotate(-25 148 218)" fill="#FFFFFF" fill-opacity="0.22"/>
+  <!-- Lipstick (Right/Front) -->
+  <rect x="236" y="182" width="54" height="118" rx="8" fill="#261F2B"/>
+  <rect x="242" y="156" width="42" height="32" rx="4" fill="url(#goldTube)"/>
+  <path d="M248 156 V110 C248 96 278 86 278 104 V156 Z" fill="url(#velvetBullet)"/>
+  <path d="M254 112 L254 150" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+  <rect x="244" y="232" width="38" height="4" rx="2" fill="url(#goldTube)"/>
+</svg>

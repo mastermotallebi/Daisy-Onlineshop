@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="cbBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FBF9FA"/>
+      <stop offset="100%" stop-color="#EFE9F1"/>
+    </radialGradient>
+    <linearGradient id="plumLeather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B4E6D"/>
+      <stop offset="100%" stop-color="#512F47"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EED492"/>
+      <stop offset="100%" stop-color="#B58E44"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#cbBg)"/>
+  <ellipse cx="200" cy="316" rx="98" ry="12" fill="#321F2D" fill-opacity="0.11"/>
+  <!-- Strap -->
+  <path d="M124 188 C124 88 276 88 276 188" stroke="#5E3953" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Bag Body -->
+  <rect x="104" y="168" width="192" height="140" rx="34" fill="#46283D"/>
+  <!-- Flap -->
+  <path d="M104 188 C104 166 122 154 144 154 H256 C278 154 296 166 296 188 V226 C296 254 268 272 200 272 C132 272 104 254 104 226 Z" fill="url(#plumLeather)"/>
+  <path d="M114 190 V222 C114 246 140 262 200 262 C260 262 286 246 286 222 V190" stroke="#9B6E8D" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Gold Clasp -->
+  <rect x="184" y="238" width="32" height="24" rx="7" fill="url(#brass)"/>
+  <circle cx="200" cy="250" r="4" fill="#46283D"/>
+</svg>

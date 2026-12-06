@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="watchBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FAF8FB"/>
+      <stop offset="100%" stop-color="#EDE7F0"/>
+    </radialGradient>
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C29E"/>
+      <stop offset="50%" stop-color="#D49E72"/>
+      <stop offset="100%" stop-color="#B0784D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#watchBg)"/>
+  <ellipse cx="200" cy="336" rx="64" ry="10" fill="#321F2D" fill-opacity="0.1"/>
+  <!-- Leather Straps -->
+  <rect x="166" y="64" width="68" height="82" rx="14" fill="#5D4258"/>
+  <rect x="166" y="254" width="68" height="80" rx="14" fill="#5D4258"/>
+  <path d="M174 74 V134 M226 74 V134 M174 266 V324 M226 266 V324" stroke="#896983" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Case & Crown -->
+  <rect x="272" y="190" width="12" height="20" rx="4" fill="url(#roseGold)"/>
+  <circle cx="200" cy="200" r="76" fill="url(#roseGold)"/>
+  <circle cx="200" cy="200" r="66" fill="#FDFBFC"/>
+  <!-- Minimalist Dial Markers -->
+  <path d="M200 144 V154 M200 246 V256 M144 200 H154 M246 200 H256" stroke="#B0784D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M200 200 L200 164 M200 200 L232 214" stroke="#261F2B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="4.5" fill="#B0784D"/>
+</svg>
